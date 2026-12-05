@@ -42,6 +42,7 @@ echo ">>> Starting llama-server on $HOST:$PORT (ctx=$CTX ub=$UB)"
 exec env ROCMFPX_DRAFT_VOCAB=16384 \
   "$BUILD_DIR/bin/llama-server" \
   -m "$MODEL_FILE" \
+  --alias GLM-5.3-Flash-Strix128-IQ2S-IQ3XXS \
   -dev ROCm0 -ngl 999 -fa on \
   -c "$CTX" -b 2048 -ub "$UB" -ctk q8_0 -ctv q8_0 -np 1 \
   --jinja --temp 0.7 --top-p 0.95 \

@@ -104,10 +104,11 @@ Memory: on a 128 GB machine, both 128K context with `-ub 512` and 64K context wi
 | `--temp 0.7 --top-p 0.95` | default sampling |
 | `--host $HOST --port $PORT` | listen address |
 | `--metrics` | Prometheus metrics at `/metrics` |
+| `--alias GLM-5.3-Flash-Strix128-IQ2S-IQ3XXS` | model id in API responses (default would be the model file path) |
 
 ## Using the server
 
-Any OpenAI-compatible client works with base URL `http://<host>:8000/v1`.
+Any OpenAI-compatible client works with base URL `http://<host>:8000/v1`. Use `GLM-5.3-Flash-Strix128-IQ2S-IQ3XXS` as the model id.
 
 ```bash
 curl http://localhost:8000/v1/chat/completions \
