@@ -1,5 +1,7 @@
 # GLM-5.3-Flash on Strix Halo (128 GB)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 One script, `run.sh`, that clones ROCmFPX, builds it, downloads the model and starts an OpenAI-compatible server for
 [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) on an AMD Ryzen AI Max ("Strix Halo", gfx1151) machine with 128 GB of memory. The whole model runs on the GPU.
 
@@ -144,3 +146,7 @@ curl http://localhost:8000/metrics
 - Model: [Z.ai GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash), MIT License.
 - GGUF quantization: [cafonez/GLM-5.3-Flash-Strix-128GB-GGUF](https://huggingface.co/cafonez/GLM-5.3-Flash-Strix-128GB-GGUF).
 - Engine: [ROCmFPX](https://github.com/charlie12345/ROCmFPX/tree/glm-5.3-flash-strix128), based on [llama.cpp](https://github.com/ggml-org/llama.cpp).
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
